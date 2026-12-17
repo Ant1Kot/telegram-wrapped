@@ -1,0 +1,9 @@
+.env
+*.session
+*.session-journal
+.cache_wraps/
+.wrap_stats.json
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
